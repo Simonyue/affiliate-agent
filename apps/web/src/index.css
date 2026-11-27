@@ -1,0 +1,54 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Avenir Next", "PingFang SC", "Hiragino Sans GB", "Noto Sans SC", "Microsoft YaHei", sans-serif;
+  --font-serif: "Iowan Old Style", Palatino, "Palatino Linotype", "Songti SC", "STSong", serif;
+  --color-paper: #f3efe6;
+  --color-ink: #1c1915;
+  --color-muted: #6f675e;
+  --color-panel: #fbf8f3;
+  --color-line: #e3d8c8;
+  --color-accent: #0f6b50;
+  --color-accent-soft: #e5f3ec;
+  --color-warn: #8a4b08;
+  --color-warn-soft: #f8efd8;
+  --color-danger: #8d2f2f;
+  --color-danger-soft: #f8e6e2;
+  --color-info: #1d4e72;
+}
+
+html,
+body,
+#root {
+  min-height: 100%;
+}
+
+body {
+  margin: 0;
+  background:
+    radial-gradient(1200px 400px at 10% -10%, rgba(15, 107, 80, 0.08), transparent 50%),
+    var(--color-paper);
+  color: var(--color-ink);
+  font-family: var(--font-sans);
+}
+
+button,
+textarea,
+input {
+  font: inherit;
+}
+
+::selection {
+  background: #cfe6db;
+}
+
+.rail {
+  background-image: linear-gradient(var(--color-line), var(--color-line));
+  background-size: 1px 100%;
+  background-repeat: no-repeat;
+  background-position: 11px 0;
+}
+
+.mono {
+  font-family: "IBM Plex Mono", "SFMono-Regular", ui-monospace, monospace;
+}

@@ -1,0 +1,21 @@
+node_modules
+agent-tools
+dist
+.turbo
+.env
+.env.local
+*.log
+data/*
+!data/catalog.json
+apps/**/data/
+eval/out
+playwright-report
+test-results
+blob-report
+.DS_Store
+coverage
+*.tsbuildinfo
+
+# SQLite sidecars (also covered by data/*, kept as a safety net)
+*.sqlite-wal
+*.sqlite-shm

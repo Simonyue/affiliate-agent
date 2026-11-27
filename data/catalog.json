@@ -1,0 +1,990 @@
+{
+  "seed": 20261113,
+  "disclaimer": "Synthetic demo catalog generated from a fixed seed. Brands, creators, prices, commission rates, and conversion rates are fictional.",
+  "products": [
+    {
+      "id": "p_001",
+      "brand": "晚棠",
+      "name": "持妆粉底液",
+      "category": "美妆",
+      "priceCny": 379,
+      "commissionRate": 0.149,
+      "estConversion": 0.0474,
+      "tags": [
+        "底妆",
+        "通勤"
+      ],
+      "marketplace": "澄光集市",
+      "synthetic": true
+    },
+    {
+      "id": "p_002",
+      "brand": "青禾",
+      "name": "柔焦散粉",
+      "category": "美妆",
+      "priceCny": 452,
+      "commissionRate": 0.121,
+      "estConversion": 0.0584,
+      "tags": [
+        "定妆",
+        "油皮"
+      ],
+      "marketplace": "澄光集市",
+      "synthetic": true
+    },
+    {
+      "id": "p_003",
+      "brand": "雾屿",
+      "name": "丝绒唇釉",
+      "category": "美妆",
+      "priceCny": 36,
+      "commissionRate": 0.267,
+      "estConversion": 0.0534,
+      "tags": [
+        "唇妆",
+        "日常"
+      ],
+      "marketplace": "澄光集市",
+      "synthetic": true
+    },
+    {
+      "id": "p_004",
+      "brand": "木白",
+      "name": "纤细眉笔",
+      "category": "美妆",
+      "priceCny": 109,
+      "commissionRate": 0.204,
+      "estConversion": 0.015,
+      "tags": [
+        "眉妆",
+        "新手"
+      ],
+      "marketplace": "澄光集市",
+      "synthetic": true
+    },
+    {
+      "id": "p_005",
+      "brand": "南风",
+      "name": "净澈卸妆膏",
+      "category": "美妆",
+      "priceCny": 378,
+      "commissionRate": 0.149,
+      "estConversion": 0.0476,
+      "tags": [
+        "卸妆",
+        "敏感"
+      ],
+      "marketplace": "澄光集市",
+      "synthetic": true
+    },
+    {
+      "id": "p_006",
+      "brand": "澄光",
+      "name": "轻透防晒乳",
+      "category": "美妆",
+      "priceCny": 98,
+      "commissionRate": 0.306,
+      "estConversion": 0.029,
+      "tags": [
+        "防晒",
+        "通勤"
+      ],
+      "marketplace": "澄光集市",
+      "synthetic": true
+    },
+    {
+      "id": "p_007",
+      "brand": "拾色",
+      "name": "低饱和腮红",
+      "category": "美妆",
+      "priceCny": 231,
+      "commissionRate": 0.176,
+      "estConversion": 0.017,
+      "tags": [
+        "腮红",
+        "日常"
+      ],
+      "marketplace": "澄光集市",
+      "synthetic": true
+    },
+    {
+      "id": "p_008",
+      "brand": "晚照",
+      "name": "定妆喷雾",
+      "category": "美妆",
+      "priceCny": 324,
+      "commissionRate": 0.288,
+      "estConversion": 0.0376,
+      "tags": [
+        "定妆",
+        "补妆"
+      ],
+      "marketplace": "澄光集市",
+      "synthetic": true
+    },
+    {
+      "id": "p_009",
+      "brand": "青柿",
+      "name": "眼线胶笔",
+      "category": "美妆",
+      "priceCny": 417,
+      "commissionRate": 0.163,
+      "estConversion": 0.0151,
+      "tags": [
+        "眼妆",
+        "新手"
+      ],
+      "marketplace": "澄光集市",
+      "synthetic": true
+    },
+    {
+      "id": "p_010",
+      "brand": "雾粉",
+      "name": "膏状高光",
+      "category": "美妆",
+      "priceCny": 65,
+      "commissionRate": 0.299,
+      "estConversion": 0.0324,
+      "tags": [
+        "高光",
+        "面部"
+      ],
+      "marketplace": "澄光集市",
+      "synthetic": true
+    },
+    {
+      "id": "p_011",
+      "brand": "木槿",
+      "name": "纤长睫毛膏",
+      "category": "美妆",
+      "priceCny": 396,
+      "commissionRate": 0.24,
+      "estConversion": 0.0173,
+      "tags": [
+        "睫毛",
+        "日常"
+      ],
+      "marketplace": "澄光集市",
+      "synthetic": true
+    },
+    {
+      "id": "p_012",
+      "brand": "南枝",
+      "name": "修容盘",
+      "category": "美妆",
+      "priceCny": 448,
+      "commissionRate": 0.305,
+      "estConversion": 0.0282,
+      "tags": [
+        "修容",
+        "立体"
+      ],
+      "marketplace": "澄光集市",
+      "synthetic": true
+    },
+    {
+      "id": "p_013",
+      "brand": "白茶山",
+      "name": "修护精华",
+      "category": "护肤",
+      "priceCny": 286,
+      "commissionRate": 0.265,
+      "estConversion": 0.0396,
+      "tags": [
+        "屏障",
+        "夜间"
+      ],
+      "marketplace": "澄光集市",
+      "synthetic": true
+    },
+    {
+      "id": "p_014",
+      "brand": "北岛",
+      "name": "屏障面霜",
+      "category": "护肤",
+      "priceCny": 116,
+      "commissionRate": 0.099,
+      "estConversion": 0.0199,
+      "tags": [
+        "干皮",
+        "换季"
+      ],
+      "marketplace": "澄光集市",
+      "synthetic": true
+    },
+    {
+      "id": "p_015",
+      "brand": "慢半拍",
+      "name": "酵母爽肤水",
+      "category": "护肤",
+      "priceCny": 273,
+      "commissionRate": 0.097,
+      "estConversion": 0.0274,
+      "tags": [
+        "保湿",
+        "晨间"
+      ],
+      "marketplace": "澄光集市",
+      "synthetic": true
+    },
+    {
+      "id": "p_016",
+      "brand": "小山茶",
+      "name": "神经酰胺乳液",
+      "category": "护肤",
+      "priceCny": 90,
+      "commissionRate": 0.191,
+      "estConversion": 0.0565,
+      "tags": [
+        "舒缓",
+        "换季"
+      ],
+      "marketplace": "澄光集市",
+      "synthetic": true
+    },
+    {
+      "id": "p_017",
+      "brand": "纸间",
+      "name": "清洁泥膜",
+      "category": "护肤",
+      "priceCny": 258,
+      "commissionRate": 0.12,
+      "estConversion": 0.0587,
+      "tags": [
+        "清洁",
+        "周末"
+      ],
+      "marketplace": "澄光集市",
+      "synthetic": true
+    },
+    {
+      "id": "p_018",
+      "brand": "盐白",
+      "name": "氨基酸洁面",
+      "category": "护肤",
+      "priceCny": 66,
+      "commissionRate": 0.082,
+      "estConversion": 0.0327,
+      "tags": [
+        "洁面",
+        "每天"
+      ],
+      "marketplace": "澄光集市",
+      "synthetic": true
+    },
+    {
+      "id": "p_019",
+      "brand": "深林",
+      "name": "头皮磨砂膏",
+      "category": "个护",
+      "priceCny": 460,
+      "commissionRate": 0.227,
+      "estConversion": 0.0517,
+      "tags": [
+        "头皮",
+        "每周"
+      ],
+      "marketplace": "澄光集市",
+      "synthetic": true
+    },
+    {
+      "id": "p_020",
+      "brand": "暖柿",
+      "name": "植萃护手霜",
+      "category": "个护",
+      "priceCny": 394,
+      "commissionRate": 0.134,
+      "estConversion": 0.0461,
+      "tags": [
+        "护手",
+        "秋冬"
+      ],
+      "marketplace": "澄光集市",
+      "synthetic": true
+    },
+    {
+      "id": "p_021",
+      "brand": "青柑",
+      "name": "口腔清新喷雾",
+      "category": "个护",
+      "priceCny": 291,
+      "commissionRate": 0.15,
+      "estConversion": 0.0644,
+      "tags": [
+        "口腔",
+        "随身"
+      ],
+      "marketplace": "澄光集市",
+      "synthetic": true
+    },
+    {
+      "id": "p_022",
+      "brand": "月白",
+      "name": "身体乳",
+      "category": "个护",
+      "priceCny": 273,
+      "commissionRate": 0.303,
+      "estConversion": 0.0223,
+      "tags": [
+        "身体",
+        "干皮"
+      ],
+      "marketplace": "澄光集市",
+      "synthetic": true
+    },
+    {
+      "id": "p_023",
+      "brand": "河灯",
+      "name": "固体香膏",
+      "category": "个护",
+      "priceCny": 175,
+      "commissionRate": 0.299,
+      "estConversion": 0.0612,
+      "tags": [
+        "香氛",
+        "通勤"
+      ],
+      "marketplace": "澄光集市",
+      "synthetic": true
+    },
+    {
+      "id": "p_024",
+      "brand": "软雾",
+      "name": "护发精油",
+      "category": "个护",
+      "priceCny": 401,
+      "commissionRate": 0.309,
+      "estConversion": 0.0374,
+      "tags": [
+        "护发",
+        "毛躁"
+      ],
+      "marketplace": "澄光集市",
+      "synthetic": true
+    },
+    {
+      "id": "p_025",
+      "brand": "棉野",
+      "name": "婴儿湿巾",
+      "category": "母婴",
+      "priceCny": 390,
+      "commissionRate": 0.208,
+      "estConversion": 0.0299,
+      "tags": [
+        "湿巾",
+        "出门"
+      ],
+      "marketplace": "澄光集市",
+      "synthetic": true
+    },
+    {
+      "id": "p_026",
+      "brand": "糯米团",
+      "name": "儿童牙刷",
+      "category": "母婴",
+      "priceCny": 137,
+      "commissionRate": 0.236,
+      "estConversion": 0.061,
+      "tags": [
+        "口腔",
+        "3岁+"
+      ],
+      "marketplace": "澄光集市",
+      "synthetic": true
+    },
+    {
+      "id": "p_027",
+      "brand": "小航船",
+      "name": "学饮杯",
+      "category": "母婴",
+      "priceCny": 73,
+      "commissionRate": 0.162,
+      "estConversion": 0.015,
+      "tags": [
+        "喝水",
+        "幼儿"
+      ],
+      "marketplace": "澄光集市",
+      "synthetic": true
+    },
+    {
+      "id": "p_028",
+      "brand": "云朵毯",
+      "name": "婴儿抱被",
+      "category": "母婴",
+      "priceCny": 352,
+      "commissionRate": 0.095,
+      "estConversion": 0.0468,
+      "tags": [
+        "睡眠",
+        "春秋"
+      ],
+      "marketplace": "澄光集市",
+      "synthetic": true
+    },
+    {
+      "id": "p_029",
+      "brand": "芽芽",
+      "name": "儿童洗发沐浴",
+      "category": "母婴",
+      "priceCny": 129,
+      "commissionRate": 0.203,
+      "estConversion": 0.0696,
+      "tags": [
+        "洗护",
+        "每天"
+      ],
+      "marketplace": "澄光集市",
+      "synthetic": true
+    },
+    {
+      "id": "p_030",
+      "brand": "麦浪",
+      "name": "托腹带",
+      "category": "母婴",
+      "priceCny": 100,
+      "commissionRate": 0.219,
+      "estConversion": 0.0393,
+      "tags": [
+        "孕期",
+        "支撑"
+      ],
+      "marketplace": "澄光集市",
+      "synthetic": true
+    },
+    {
+      "id": "p_031",
+      "brand": "澄麦",
+      "name": "烘焙燕麦脆",
+      "category": "食品",
+      "priceCny": 243,
+      "commissionRate": 0.279,
+      "estConversion": 0.0225,
+      "tags": [
+        "早餐",
+        "燕麦"
+      ],
+      "marketplace": "澄光集市",
+      "synthetic": true
+    },
+    {
+      "id": "p_032",
+      "brand": "焙小山",
+      "name": "坚果碎",
+      "category": "食品",
+      "priceCny": 286,
+      "commissionRate": 0.189,
+      "estConversion": 0.0365,
+      "tags": [
+        "烘焙",
+        "加料"
+      ],
+      "marketplace": "澄光集市",
+      "synthetic": true
+    },
+    {
+      "id": "p_033",
+      "brand": "青柠社",
+      "name": "果汁软糖",
+      "category": "食品",
+      "priceCny": 94,
+      "commissionRate": 0.167,
+      "estConversion": 0.0548,
+      "tags": [
+        "零食",
+        "独立装"
+      ],
+      "marketplace": "澄光集市",
+      "synthetic": true
+    },
+    {
+      "id": "p_034",
+      "brand": "慢煮",
+      "name": "挂耳咖啡",
+      "category": "食品",
+      "priceCny": 420,
+      "commissionRate": 0.138,
+      "estConversion": 0.0399,
+      "tags": [
+        "咖啡",
+        "办公"
+      ],
+      "marketplace": "澄光集市",
+      "synthetic": true
+    },
+    {
+      "id": "p_035",
+      "brand": "山核",
+      "name": "每日坚果",
+      "category": "食品",
+      "priceCny": 389,
+      "commissionRate": 0.254,
+      "estConversion": 0.0194,
+      "tags": [
+        "坚果",
+        "小包"
+      ],
+      "marketplace": "澄光集市",
+      "synthetic": true
+    },
+    {
+      "id": "p_036",
+      "brand": "甘草",
+      "name": "菊花茶包",
+      "category": "食品",
+      "priceCny": 345,
+      "commissionRate": 0.271,
+      "estConversion": 0.0549,
+      "tags": [
+        "茶",
+        "下午"
+      ],
+      "marketplace": "澄光集市",
+      "synthetic": true
+    },
+    {
+      "id": "p_037",
+      "brand": "木序",
+      "name": "大豆香薰蜡烛",
+      "category": "家居",
+      "priceCny": 38,
+      "commissionRate": 0.239,
+      "estConversion": 0.0514,
+      "tags": [
+        "香氛",
+        "客厅"
+      ],
+      "marketplace": "澄光集市",
+      "synthetic": true
+    },
+    {
+      "id": "p_038",
+      "brand": "白瓷",
+      "name": "粗陶马克杯",
+      "category": "家居",
+      "priceCny": 147,
+      "commissionRate": 0.216,
+      "estConversion": 0.0353,
+      "tags": [
+        "杯具",
+        "桌面"
+      ],
+      "marketplace": "澄光集市",
+      "synthetic": true
+    },
+    {
+      "id": "p_039",
+      "brand": "折叠社",
+      "name": "布艺收纳箱",
+      "category": "家居",
+      "priceCny": 191,
+      "commissionRate": 0.102,
+      "estConversion": 0.0398,
+      "tags": [
+        "收纳",
+        "卧室"
+      ],
+      "marketplace": "澄光集市",
+      "synthetic": true
+    },
+    {
+      "id": "p_040",
+      "brand": "夜读",
+      "name": "阅读台灯",
+      "category": "家居",
+      "priceCny": 102,
+      "commissionRate": 0.208,
+      "estConversion": 0.0471,
+      "tags": [
+        "灯具",
+        "书桌"
+      ],
+      "marketplace": "澄光集市",
+      "synthetic": true
+    },
+    {
+      "id": "p_041",
+      "brand": "棉麻社",
+      "name": "水洗抱枕套",
+      "category": "家居",
+      "priceCny": 125,
+      "commissionRate": 0.259,
+      "estConversion": 0.0259,
+      "tags": [
+        "软装",
+        "沙发"
+      ],
+      "marketplace": "澄光集市",
+      "synthetic": true
+    },
+    {
+      "id": "p_042",
+      "brand": "清水",
+      "name": "玻璃冷水壶",
+      "category": "家居",
+      "priceCny": 466,
+      "commissionRate": 0.276,
+      "estConversion": 0.0546,
+      "tags": [
+        "茶具",
+        "客厅"
+      ],
+      "marketplace": "澄光集市",
+      "synthetic": true
+    },
+    {
+      "id": "p_043",
+      "brand": "方寸",
+      "name": "移动电源",
+      "category": "数码",
+      "priceCny": 425,
+      "commissionRate": 0.108,
+      "estConversion": 0.0207,
+      "tags": [
+        "充电",
+        "出行"
+      ],
+      "marketplace": "澄光集市",
+      "synthetic": true
+    },
+    {
+      "id": "p_044",
+      "brand": "线轴",
+      "name": "编织数据线",
+      "category": "数码",
+      "priceCny": 354,
+      "commissionRate": 0.314,
+      "estConversion": 0.0566,
+      "tags": [
+        "线材",
+        "桌面"
+      ],
+      "marketplace": "澄光集市",
+      "synthetic": true
+    },
+    {
+      "id": "p_045",
+      "brand": "静音社",
+      "name": "耳机收纳盒",
+      "category": "数码",
+      "priceCny": 128,
+      "commissionRate": 0.149,
+      "estConversion": 0.0582,
+      "tags": [
+        "收纳",
+        "通勤"
+      ],
+      "marketplace": "澄光集市",
+      "synthetic": true
+    },
+    {
+      "id": "p_046",
+      "brand": "桌面研究所",
+      "name": "显示器支架",
+      "category": "数码",
+      "priceCny": 252,
+      "commissionRate": 0.295,
+      "estConversion": 0.0339,
+      "tags": [
+        "桌面",
+        "办公"
+      ],
+      "marketplace": "澄光集市",
+      "synthetic": true
+    },
+    {
+      "id": "p_047",
+      "brand": "轻键",
+      "name": "机械键帽套装",
+      "category": "数码",
+      "priceCny": 109,
+      "commissionRate": 0.236,
+      "estConversion": 0.013,
+      "tags": [
+        "键盘",
+        "桌面"
+      ],
+      "marketplace": "澄光集市",
+      "synthetic": true
+    },
+    {
+      "id": "p_048",
+      "brand": "漫游",
+      "name": "折叠手机支架",
+      "category": "数码",
+      "priceCny": 281,
+      "commissionRate": 0.14,
+      "estConversion": 0.0615,
+      "tags": [
+        "支架",
+        "追剧"
+      ],
+      "marketplace": "澄光集市",
+      "synthetic": true
+    },
+    {
+      "id": "p_049",
+      "brand": "出跑",
+      "name": "运动水壶",
+      "category": "运动",
+      "priceCny": 406,
+      "commissionRate": 0.157,
+      "estConversion": 0.0589,
+      "tags": [
+        "补水",
+        "跑步"
+      ],
+      "marketplace": "澄光集市",
+      "synthetic": true
+    },
+    {
+      "id": "p_050",
+      "brand": "拉伸带社",
+      "name": "环形弹力带",
+      "category": "运动",
+      "priceCny": 201,
+      "commissionRate": 0.186,
+      "estConversion": 0.0316,
+      "tags": [
+        "力量",
+        "居家"
+      ],
+      "marketplace": "澄光集市",
+      "synthetic": true
+    },
+    {
+      "id": "p_051",
+      "brand": "垫上",
+      "name": "防滑瑜伽垫",
+      "category": "运动",
+      "priceCny": 430,
+      "commissionRate": 0.126,
+      "estConversion": 0.0194,
+      "tags": [
+        "瑜伽",
+        "居家"
+      ],
+      "marketplace": "澄光集市",
+      "synthetic": true
+    },
+    {
+      "id": "p_052",
+      "brand": "节拍",
+      "name": "轴承跳绳",
+      "category": "运动",
+      "priceCny": 448,
+      "commissionRate": 0.211,
+      "estConversion": 0.0505,
+      "tags": [
+        "有氧",
+        "小场地"
+      ],
+      "marketplace": "澄光集市",
+      "synthetic": true
+    },
+    {
+      "id": "p_053",
+      "brand": "稳腕",
+      "name": "运动护腕",
+      "category": "运动",
+      "priceCny": 172,
+      "commissionRate": 0.167,
+      "estConversion": 0.0613,
+      "tags": [
+        "保护",
+        "训练"
+      ],
+      "marketplace": "澄光集市",
+      "synthetic": true
+    },
+    {
+      "id": "p_054",
+      "brand": "干爽",
+      "name": "速干运动毛巾",
+      "category": "运动",
+      "priceCny": 165,
+      "commissionRate": 0.159,
+      "estConversion": 0.0319,
+      "tags": [
+        "毛巾",
+        "健身"
+      ],
+      "marketplace": "澄光集市",
+      "synthetic": true
+    }
+  ],
+  "kols": [
+    {
+      "id": "kol_linxiahe",
+      "name": "林夏禾",
+      "platform": "小红书",
+      "categories": [
+        "美妆"
+      ],
+      "tone": "干脆，少感叹号",
+      "audience": "通勤妆新手",
+      "focus": "持妆时长和色号是否踩雷",
+      "opening": "我习惯把底妆控制在十分钟内说完。",
+      "followerBand": "3万–8万",
+      "synthetic": true
+    },
+    {
+      "id": "kol_zhouwanning",
+      "name": "周晚宁",
+      "platform": "抖音",
+      "categories": [
+        "美妆",
+        "个护"
+      ],
+      "tone": "口播短句",
+      "audience": "想快速看完色号的人",
+      "focus": "上嘴或上脸的即时观感和价格带",
+      "opening": "这条只讲我会不会回购。",
+      "followerBand": "3万–8万",
+      "synthetic": true
+    },
+    {
+      "id": "kol_chenzhipian",
+      "name": "陈纸片",
+      "platform": "小红书",
+      "categories": [
+        "护肤"
+      ],
+      "tone": "成分党，不吓用户",
+      "audience": "换季容易不舒服的干皮",
+      "focus": "成分表里有没有她在意的保湿路线",
+      "opening": "先看配方逻辑，再决定要不要空瓶。",
+      "followerBand": "30万–60万",
+      "synthetic": true
+    },
+    {
+      "id": "kol_sumai",
+      "name": "苏麦",
+      "platform": "哔哩哔哩",
+      "categories": [
+        "护肤",
+        "个护"
+      ],
+      "tone": "慢测评",
+      "audience": "愿意看完对比的人",
+      "focus": "使用两周后的肤感变化",
+      "opening": "视频里我会把用法和停用信号一起说。",
+      "followerBand": "3万–8万",
+      "synthetic": true
+    },
+    {
+      "id": "kol_henanfeng",
+      "name": "何南风",
+      "platform": "小红书",
+      "categories": [
+        "个护"
+      ],
+      "tone": "生活记录",
+      "audience": "在意气味和携带的人",
+      "focus": "气味是否扰人和包装是否漏",
+      "opening": "我只记录自己会放进包里的东西。",
+      "followerBand": "15万–30万",
+      "synthetic": true
+    },
+    {
+      "id": "kol_xuman",
+      "name": "许慢",
+      "platform": "抖音",
+      "categories": [
+        "母婴"
+      ],
+      "tone": "平静，不贩卖焦虑",
+      "audience": "一岁前后家庭",
+      "focus": "材质、清洁和是否好收纳",
+      "opening": "家里已经够吵了，选物就讲实用。",
+      "followerBand": "15万–30万",
+      "synthetic": true
+    },
+    {
+      "id": "kol_jiangxiaoman",
+      "name": "江小满",
+      "platform": "小红书",
+      "categories": [
+        "母婴",
+        "家居"
+      ],
+      "tone": "清单体",
+      "audience": "准备待产包的人",
+      "focus": "体积、洗涤和复购周期",
+      "opening": "清单只留我用完还会再买的。",
+      "followerBand": "15万–30万",
+      "synthetic": true
+    },
+    {
+      "id": "kol_luobeihai",
+      "name": "罗北海",
+      "platform": "抖音",
+      "categories": [
+        "食品"
+      ],
+      "tone": "厨房实拍",
+      "audience": "自己做早餐的人",
+      "focus": "配料表长短和实际口味",
+      "opening": "镜头对着配料表，不对着滤镜。",
+      "followerBand": "30万–60万",
+      "synthetic": true
+    },
+    {
+      "id": "kol_tangci",
+      "name": "唐瓷",
+      "platform": "小红书",
+      "categories": [
+        "家居"
+      ],
+      "tone": "空间克制",
+      "audience": "小户型租房",
+      "focus": "尺寸、气味残留和退换",
+      "opening": "小房间里，多一件就要少一件。",
+      "followerBand": "15万–30万",
+      "synthetic": true
+    },
+    {
+      "id": "kol_hanzhuomian",
+      "name": "韩桌面",
+      "platform": "哔哩哔哩",
+      "categories": [
+        "数码"
+      ],
+      "tone": "参数翻译成人话",
+      "audience": "整顿桌面的上班族",
+      "focus": "接口、重量和是否晃",
+      "opening": "参数我翻成能不能天天用。",
+      "followerBand": "15万–30万",
+      "synthetic": true
+    },
+    {
+      "id": "kol_liangpao",
+      "name": "梁跑",
+      "platform": "抖音",
+      "categories": [
+        "运动"
+      ],
+      "tone": "训练日志",
+      "audience": "居家练和夜跑的人",
+      "focus": "防滑、重量和清洗",
+      "opening": "训练完再评价，不在开箱时下结论。",
+      "followerBand": "8万–15万",
+      "synthetic": true
+    },
+    {
+      "id": "kol_shenqinggan",
+      "name": "沈青柑",
+      "platform": "微博",
+      "categories": [
+        "食品",
+        "个护"
+      ],
+      "tone": "短评",
+      "audience": "办公室抽屉囤货",
+      "focus": "独立包装和保质期",
+      "opening": "抽屉里的位置只有这么大。",
+      "followerBand": "30万–60万",
+      "synthetic": true
+    }
+  ]
+}

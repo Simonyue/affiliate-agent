@@ -1,0 +1,21 @@
+# Optional checkpoint store. The app defaults to SQLite and does not require this file.
+# Start it, then set CHECKPOINT_URL=postgres://affiliate:affiliate@127.0.0.1:5432/affiliate
+services:
+  postgres:
+    image: postgres:16-alpine
+    environment:
+      POSTGRES_USER: affiliate
+      POSTGRES_PASSWORD: affiliate
+      POSTGRES_DB: affiliate
+    ports:
+      - "54329:5432"
+    volumes:
+      - affiliate_pg:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U affiliate -d affiliate"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+
+volumes:
+  affiliate_pg:
