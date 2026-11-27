@@ -41,13 +41,13 @@ flowchart LR
 flowchart TD
   web[Vite React SPA] -->|REST + SSE| api[NestJS API]
   api --> runner[Agent runner]
-  runner --> graph[LangGraph StateGraph]
-  graph --> llm[LLM gateway]
+  runner --> agentGraph[LangGraph StateGraph]
+  agentGraph --> llm[LLM gateway]
   llm --> mock[Mock provider]
   llm --> deepseek[DeepSeek chat completions]
-  graph --> tools[Tools]
+  agentGraph --> tools[Tools]
   tools --> sqlite[(SQLite 商品库 / 任务 / 事件)]
-  graph --> cp[(检查点 SQLite 或 Postgres)]
+  agentGraph --> cp[(检查点 SQLite 或 Postgres)]
   runner --> events[(事件日志)]
   web -->|EventSource 按序号续传| events
 ```
